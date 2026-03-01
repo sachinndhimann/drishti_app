@@ -1,0 +1,25 @@
+{
+  "expo": {
+    "name": "Drishti",
+    "slug": "drishti",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "drishti",
+    "userInterfaceStyle": "light",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E5EFEA"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
+

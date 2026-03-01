@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+
+backend/.pytest_cache/
+backend/test_drishti.db
+backend/.coverage
+
+frontend/node_modules/
+frontend/.expo/
+
+.env.local
+
